@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>File Upload</title>     
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <h2>Upload a File</h2>    
+  <form onsubmit="submittingTheForm(event)"  method="POST" enctype="multipart/form-data">
+    <input onchange="changeTheForm()" id="inputId" type="file" name="myFile" />   
+    <br/> 
+    <input  id="nameEl" type="name" required/>  
+    <br/> 
+    <input id="emailEl" type="email" required/>
+    <br/>  
+    <button type="submit">Upload</button>
+  </form>  
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+
+input{
+    color: red;
+}  
+
+form{
+     padding: 10px; 
+} 
+form>input{
+    margin: 10px;
+} 
+
+#nameEl{
+    width: 200px;
+}  
+
+#emailEl{
+    width: 200px;
+} 
+
+button:hover{
+    cursor: pointer;
+}
